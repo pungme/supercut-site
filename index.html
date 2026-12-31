@@ -13,14 +13,14 @@
 <meta property="og:image" content="assets/share.jpg">
 <meta property="og:image:alt" content="Supercut's editor with Tears of Steel footage and AI notes beside the timeline.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="nav-inner">
-<a class="brand" href="#top" aria-label="Supercut home"><img src="assets/mark.svg" width="25" height="24" alt="">Supercut</a>
+<a class="brand" href="#top" aria-label="Supercut home"><img class="app-icon" src="assets/app-icon.svg" width="32" height="32" alt="">Supercut</a>
 <nav aria-label="Main navigation"><a href="#workflow">AI editing</a><a href="#editor">The editor</a><a class="nav-cta" href="#availability">Availability <span aria-hidden="true">↗</span></a></nav>
 </div></header>
 <main id="main" tabindex="-1">
@@ -35,11 +35,16 @@
 <section class="workflow wrap" id="workflow" aria-labelledby="workflow-title">
 <div class="section-intro"><p class="eyebrow">01 / From intention to edit</p><h2 id="workflow-title">Say what you see<br>in your head.</h2><p class="intro-copy">A tighter opening. A warmer look. Another way into the scene. Leave a note where the work belongs.</p></div>
 <div class="workflow-grid">
-<div class="workflow-picture"><figure><img src="assets/assistant-detail.webp" width="800" height="770" loading="lazy" alt="Supercut's docked assistant shows notes ready to review, a queued note and a note choosing takes."></figure><p class="image-label">The assistant, right beside your edit.</p></div>
 <div class="workflow-steps">
-<article class="workflow-step" data-step="0"><span class="step-number">01</span><h3>Give it direction.</h3><p>Select a clip or a time range. Press <kbd>⌘K</kbd> and describe the change. Keep an edit between In and Out to work on just that stretch.</p></article>
-<article class="workflow-step" data-step="1"><span class="step-number">02</span><h3>Keep your momentum.</h3><p>Leave more than one note. Notes can work in parallel while you carry on editing. Follow their progress in the assistant beside the timeline.</p></article>
-<article class="workflow-step" data-step="2"><span class="step-number">03</span><h3>You choose the cut.</h3><p>Compare a proposal with the original. Ask for alternate takes. Review the changes, accept what works and undo when you need to.</p></article>
+<article class="workflow-step" data-step="0">
+<figure class="step-shot"><img src="assets/step-1-direction.webp" width="1120" height="1078" loading="lazy" alt="Supercut's viewer and timeline: a 16.7-second range is marked in yellow and the Ask Supercut panel, pinned to that range, holds the note “Make it warmer”."><figcaption>A note, pinned to the range you marked.</figcaption></figure>
+<div class="step-copy"><span class="step-number">01</span><h3>Give it direction.</h3><p>Select a clip or a time range. Press <kbd>⌘K</kbd> and describe the change. Keep an edit between In and Out to work on just that stretch.</p></div></article>
+<article class="workflow-step" data-step="1">
+<figure class="step-shot"><img src="assets/assistant-detail.webp" width="800" height="770" loading="lazy" alt="Supercut's docked assistant lists twelve notes: one working, one waiting, one with a question and the rest ready to review."><figcaption>Every note, right beside your edit.</figcaption></figure>
+<div class="step-copy"><span class="step-number">02</span><h3>Keep your momentum.</h3><p>Leave more than one note. Notes can work in parallel while you carry on editing. Follow their progress in the assistant beside the timeline.</p></div></article>
+<article class="workflow-step" data-step="2">
+<figure class="step-shot"><img src="assets/step-3-compare.webp" width="1120" height="1078" loading="lazy" alt="The original shot above the proposed, warmer one, beside the note: Take 2 of three is chosen, with Accept and Discard under it."><figcaption>Original and proposal. Nothing changes until you accept.</figcaption></figure>
+<div class="step-copy"><span class="step-number">03</span><h3>You choose the cut.</h3><p>Compare a proposal with the original. Ask for alternate takes. Review the changes, accept what works and undo when you need to.</p></div></article>
 </div></div>
 </section>
 <section class="footage section-pad" id="footage" aria-labelledby="footage-title"><div class="wrap">
@@ -55,8 +60,8 @@
 <div class="continuity"><div><p class="eyebrow">Mac + iPad</p><h3>The same project.<br>A different place.</h3></div><p>Keep a project in your iCloud and open it on your iPad. Prepare cloud proxies on Mac to edit with smaller copies when the original drives are away. Download the project and its media before working offline.</p></div>
 </section>
 <section class="connection section-pad" id="connection"><div class="wrap connection-grid"><div><p class="eyebrow">Your AI connection</p><h2>Bring your<br>own AI.</h2></div><div><p class="large-copy">A familiar subscription.<br>A new place to create.</p><p>Connect Claude Code, Codex or Antigravity on your Mac. Choose the assistant you want to work with in Supercut.</p><p class="privacy-note">Local transcription and footage analysis build the context. Your chosen AI provider may receive text and still frames to carry out an edit. Its account terms and usage limits apply.</p></div></div></section>
-<section class="availability section-pad wrap" id="availability"><img src="assets/mark.svg" width="58" height="56" alt=""><p class="eyebrow">Supercut</p><h2>Your next cut<br>starts with an idea.</h2><button class="download-button" type="button" disabled aria-describedby="download-note">Download — not yet available</button><p id="download-note">A public download link will appear here when available.</p></section>
+<section class="availability section-pad wrap" id="availability"><img class="app-icon" src="assets/app-icon.svg" width="84" height="84" alt=""><p class="eyebrow">Supercut</p><h2>Your next cut<br>starts with an idea.</h2><button class="download-button" type="button" disabled aria-describedby="download-note">Download — not yet available</button><p id="download-note">A public download link will appear here when available.</p></section>
 </main>
-<footer class="wrap"><div class="footer-top"><a class="brand" href="#top"><img src="assets/mark.svg" width="22" height="21" alt="">Supercut</a><a class="text-link" href="#top">Back to top ↑</a></div><p>Product images show the Mac app with sample footage. AI notes in the images are demonstration states.</p><p>Footage: <a href="https://mango.blender.org/">Tears of Steel</a> © Blender Foundation, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Sample clips are trimmed; frames are shown within the editor and cropped for this page.</p><p>Mac and iPad are trademarks of Apple Inc. Other product names belong to their owners.</p></footer>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="#top"><img class="app-icon" src="assets/app-icon.svg" width="28" height="28" alt="">Supercut</a><a class="text-link" href="#top">Back to top ↑</a></div><p>Product images show the Mac app with sample footage. AI notes in the images are demonstration states.</p><p>Footage: <a href="https://mango.blender.org/">Tears of Steel</a> © Blender Foundation, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Sample clips are trimmed; frames are shown within the editor and cropped for this page.</p><p>Mac and iPad are trademarks of Apple Inc. Other product names belong to their owners.</p></footer>
 </body>
 </html>

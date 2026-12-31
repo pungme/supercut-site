@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824" width="824" height="824">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C2D35"/><stop offset="1" stop-color="#0F0F12"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#sheen)"/>
+<path d="M282.0,527.0 H467.0 Q489.0,527.0 489.0,549.0 V675.0 Q489.0,697.0 467.0,697.0 H282.0 A40,40 0 0 1 242.0,657.0 V567.0 A40,40 0 0 1 282.0,527.0 Z" fill="#F3F4F8"/><path d="M742.0,527.0 H557.0 Q535.0,527.0 535.0,549.0 V675.0 Q535.0,697.0 557.0,697.0 H742.0 A40,40 0 0 0 782.0,657.0 V567.0 A40,40 0 0 0 742.0,527.0 Z" fill="#F3F4F8"/><rect x="501.0" y="322" width="22" height="420" rx="11.0" fill="#FFC53D"/><circle cx="512" cy="322" r="46" fill="#FFC53D"/>
+</svg>
